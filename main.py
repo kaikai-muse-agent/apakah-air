@@ -9,8 +9,11 @@ variable is absent the folder falls back to /output.
 from pathlib import Path
 import os
 
-# Draft wording - will be replaced by the chosen entry in a later commit.
-LINE = "Tidak, setiap air punya rasa dan cerita yang berbeda."
+LINE = (
+    "Tidak: air mata asin, air hujan ikhlas, air mineral naik harga "
+    "sejak pakai botol bagus, dan air keran tetap setia meski tak "
+    "pernah dipuji."
+)
 
 
 def emit_line() -> Path:
